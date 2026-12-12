@@ -31,14 +31,14 @@ export default function LoginScreen() {
             <View style={styles.brandMark}>
               <Text style={styles.brandMarkText}>s</Text>
             </View>
-            <Text style={styles.brandName}>Stable Way</Text>
+            <Text style={styles.brandName}>stableway</Text>
           </View>
 
           <View style={styles.intro}>
-            <Text style={styles.eyebrow}>SUA VIDA FINANCEIRA, MAIS LEVE</Text>
-            <Text style={styles.title}>Bom ter você{"\n"}por aqui.</Text>
+            <Text style={styles.eyebrow}>YOUR FINANCIAL LIFE, EASIER</Text>
+            <Text style={styles.title}>Good to see you{"\n"}again!</Text>
             <Text style={styles.subtitle}>
-              Acesse sua conta e cuide do seu dinheiro do seu jeito.
+              Acess your account and take control of your finances.
             </Text>
           </View>
 
@@ -50,7 +50,7 @@ export default function LoginScreen() {
                 autoCapitalize="none"
                 autoComplete="email"
                 keyboardType="email-address"
-                placeholder="voce@email.com"
+                placeholder="example@gmail.com"
                 placeholderTextColor="#A0AAA5"
                 returnKeyType="next"
                 style={styles.input}
@@ -59,13 +59,12 @@ export default function LoginScreen() {
 
             <View style={styles.fieldGroup}>
               <View style={styles.passwordLabelRow}>
-                <Text style={styles.label}>SENHA</Text>
-                <Text style={styles.forgotPassword}>Esqueceu?</Text>
+                <Text style={styles.label}>PASSWORD</Text>
               </View>
               <TextInput
-                accessibilityLabel="Senha"
+                accessibilityLabel="Password"
                 autoComplete="current-password"
-                placeholder="Digite sua senha"
+                placeholder="Enter your password"
                 placeholderTextColor="#A0AAA5"
                 secureTextEntry
                 style={styles.input}
@@ -80,9 +79,7 @@ export default function LoginScreen() {
                   pressed && styles.pressed,
                 ]}
               >
-                <Text style={styles.submitButtonText}>
-                  Entrar na minha conta
-                </Text>
+                <Text style={styles.submitButtonText}>Sign in →</Text>
                 <Text style={styles.submitArrow}>→</Text>
               </Pressable>
             </Link>
@@ -198,14 +195,21 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
+    justifyContent: "center",
     borderRadius: 15,
     backgroundColor: colors.green,
   },
   submitButtonText: {
     color: colors.ink,
-    fontSize: 15,
+    fontSize: 18,
     fontWeight: "700",
+    backgroundColor: colors.green,
+    height: 35,
+    width: 200,
+    marginLeft: 60,
+    borderRadius: 15,
+    textAlign: "center",
+    textAlignVertical: "center",
   },
   submitArrow: {
     color: colors.white,
