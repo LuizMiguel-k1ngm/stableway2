@@ -1,5 +1,6 @@
 import { Link } from "expo-router";
 import {
+  Image,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -28,10 +29,12 @@ export default function LoginScreen() {
       >
         <View style={styles.content}>
           <View style={styles.brand}>
-            <View style={styles.brandMark}>
-              <Text style={styles.brandMarkText}>s</Text>
-            </View>
-            <Text style={styles.brandName}>stableway</Text>
+            <Image
+              source={require("../../assets/images/stableway-icon.png")}
+              style={styles.brandLogo}
+              resizeMode="contain"
+            />
+            <Text style={styles.brandName}>StableWay</Text>
           </View>
 
           <View style={styles.intro}>
@@ -112,6 +115,11 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: 10,
     marginBottom: 52,
+  },
+  brandLogo: {
+    width: 40,
+    height: 40,
+    borderRadius: 10,
   },
   brandMark: {
     width: 38,
